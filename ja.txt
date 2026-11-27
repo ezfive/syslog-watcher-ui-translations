@@ -2123,8 +2123,8 @@
 //ORI "Syslog Watcher Manager"
 12000 "Syslog Watcher Manager"
 
-//ORI "Settings for Syslog Watcher Manager (GUI application)."
-12001 "Syslog Watcher Manager (GUI アプリケーション) の設定です。"
+//ORI "Settings of Syslog Watcher Manager on this computer. They are saved for the current Windows user and do not change the server."
+12001 "このコンピューター上の Syslog Watcher Manager の設定です。現在の Windows ユーザー用に保存され、サーバーは変更されません。"
 
 //ORI "Behavior"
 12002 "動作"
@@ -2159,11 +2159,11 @@
 //ORI "Restart Syslog Watcher Manager to apply the language change."
 12013 "言語の変更を適用するには、Syslog Watcher Manager を再起動してください。"
 
-//ORI "Appearance"
-12014 "外観"
+//ORI "Server Tab"
+12014 "サーバータブ"
 
-//ORI "Appearance settings for Syslog Watcher Manager."
-12015 "Syslog Watcher Manager の外観の設定です。"
+//ORI "Settings for the Server tab."
+12015 "サーバータブの設定です。"
 
 //ORI "System settings"
 12016 "システム設定"
@@ -2171,26 +2171,26 @@
 //ORI "Long date format"
 12017 "長い日付の形式"
 
-//ORI "Format used for long dates."
-12018 "長い日付に使用する形式です。"
+//ORI "Format used for long dates. If it is empty, the format from the Windows regional settings is used."
+12018 "長い日付に使用する形式です。空の場合は、Windows の地域設定の形式が使用されます。"
 
 //ORI "Short date format"
 12019 "短い日付の形式"
 
-//ORI "Format used for short dates."
-12020 "短い日付に使用する形式です。"
+//ORI "Format used for short dates. If it is empty, the format from the Windows regional settings is used."
+12020 "短い日付に使用する形式です。空の場合は、Windows の地域設定の形式が使用されます。"
 
 //ORI "Long time format"
 12021 "長い時刻の形式"
 
-//ORI "Format used for long times."
-12022 "長い時刻に使用する形式です。"
+//ORI "Format used for long times. If it is empty, the format from the Windows regional settings is used."
+12022 "長い時刻に使用する形式です。空の場合は、Windows の地域設定の形式が使用されます。"
 
 //ORI "Short time format"
 12023 "短い時刻の形式"
 
-//ORI "Format used for short times."
-12024 "短い時刻に使用する形式です。"
+//ORI "Format used for short times. If it is empty, the format from the Windows regional settings is used."
+12024 "短い時刻に使用する形式です。空の場合は、Windows の地域設定の形式が使用されます。"
 
 //ORI "Unable to Save Preference"
 12025 "設定を保存できません"
@@ -2242,6 +2242,12 @@
 
 //ORI "When Syslog Watcher Manager starts, maximize its window. When No, the window opens with the size and position it had when Syslog Watcher Manager was last closed."
 12065 "Syslog Watcher Manager の起動時に、ウィンドウを最大化します。[いいえ] の場合、ウィンドウは Syslog Watcher Manager を前回閉じたときのサイズと位置で開きます。"
+
+//ORI "Language and Region"
+12066 "言語と地域"
+
+//ORI "User interface language, and date and time formats."
+12067 "ユーザーインターフェイスの言語と、日付と時刻の形式の設定です。"
 
 // Collector Configuration Window 12100
 //ORI "Syslog Collector Configuration"
@@ -4197,11 +4203,11 @@
 //ORI "Click Test (Dry Run) to validate sources without writing.\r\nClick Migrate to convert the configuration to Syslog Watcher 7."
 21405 "書き込みを行わずに移行元を検証するには、[テスト (ドライラン)] をクリックします。\r\n構成を Syslog Watcher 7 に変換するには、[移行] をクリックします。"
 
-//ORI "Migrate configuration from Syslog Watcher 6 to Syslog Watcher 7?\r\n\r\nSWNGServer and SW7Collector will be stopped, and SWNGServer will be set to manual start. The SW6 license will be moved to SW7 and removed from SW6. SW7 will use the existing SW6 storage folder (no message copy). Other SW6 data will remain on disk."
-21406 "Syslog Watcher 6 から Syslog Watcher 7 に構成を移行しますか?\r\n\r\nSWNGServer と SW7Collector は停止され、SWNGServer は手動起動に設定されます。SW6 のライセンスは SW7 に移動され、SW6 からは削除されます。SW7 は既存の SW6 のストレージフォルダーを使用します (メッセージはコピーされません)。その他の SW6 のデータはディスクに残ります。"
+//ORI "Migrate configuration from Syslog Watcher 6.x?\r\n\r\nSWNGServer and SW7Collector will be stopped, and SWNGServer will be set to manual start.\r\n\r\nThe SW6 license will be moved to SW7 and removed from SW6.\r\n\r\nSW7 will use the existing SW6 storage folder (no message copy)."
+21406 "Syslog Watcher 6.x から構成を移行しますか?\r\n\r\nSWNGServer と SW7Collector は停止され、SWNGServer は手動起動に設定されます。\r\n\r\nSW6 のライセンスは SW7 に移動され、SW6 からは削除されます。\r\n\r\nSW7 は既存の SW6 のストレージフォルダーを使用します (メッセージはコピーされません)。"
 
-//ORI "Migration completed SUCCESSFULLY.\r\n\r\nSyslog Watcher 7 is ready to collect messages. Please start the Collector when you are ready.\r\n\r\nIf Syslog Watcher 6 had a license, it was moved to Syslog Watcher 7 and is no longer in Syslog Watcher 6 (see the log above). The SWNGServer service is set to manual start."
-21407 "移行が正常に完了しました。\r\n\r\nSyslog Watcher 7 はメッセージを収集する準備ができています。準備ができたらコレクターを開始してください。\r\n\r\nSyslog Watcher 6 にライセンスがあった場合、そのライセンスは Syslog Watcher 7 に移動され、Syslog Watcher 6 からは削除されています (上のログを参照)。SWNGServer サービスは手動起動に設定されています。"
+//ORI "Migration completed SUCCESSFULLY.\r\n\r\nSyslog Watcher 7 is ready to collect messages. Please start the Collector when you are ready.\r\n\r\nIf Syslog Watcher 6 had a license, it was moved to Syslog Watcher 7 and is no longer in Syslog Watcher 6 (see the log above).\r\nThe SWNGServer service is set to manual start."
+21407 "移行が正常に完了しました。\r\n\r\nSyslog Watcher 7 はメッセージを収集する準備ができています。準備ができたらコレクターを開始してください。\r\n\r\nSyslog Watcher 6 にライセンスがあった場合、そのライセンスは Syslog Watcher 7 に移動され、Syslog Watcher 6 からは削除されています (上のログを参照)。\r\nSWNGServer サービスは手動起動に設定されています。"
 
 //ORI "Migration finished with ERRORS. Review the results log."
 21408 "移行はエラーで終了しました。結果のログを確認してください。"
@@ -4428,8 +4434,8 @@
 //ORI "WARNING: SW6 storage time zone differs from the server time zone. Daily archive and leftover SW6 files will keep the SW6 time zone:"
 21487 "警告: SW6 のストレージのタイムゾーンがサーバーのタイムゾーンと異なります。日次アーカイブと残った SW6 のファイルは SW6 のタイムゾーンのままになります:"
 
-//ORI "IMPORTANT: Syslog storage retention and storage archive retention are turned off.\r\n\r\nCheck that the migrated limits are correct, then turn retention on manually in Server > Server Configuration... > Storage Maintenance.\r\nIt is left off so you can review those limits before any old messages or archives are removed."
-21488 "重要: syslog ストレージの保持とストレージのアーカイブの保持はオフになっています。\r\n\r\n移行された上限が正しいことを確認してから、サーバー > サーバーの構成... > ストレージのメンテナンス で保持を手動でオンにしてください。\r\n古いメッセージやアーカイブが削除される前に上限を確認できるように、オフのままにしてあります。"
+//ORI "IMPORTANT: Syslog storage retention and storage archive retention are turned off.\r\n\r\nCheck that the migrated limits are correct, then turn retention on manually in\r\nServer > Server Configuration... > Storage Maintenance.\r\nIt is left off so you can review those limits before any old messages or archives are removed."
+21488 "重要: syslog ストレージの保持とストレージのアーカイブの保持はオフになっています。\r\n\r\n移行された上限が正しいことを確認してから、\r\nサーバー > サーバーの構成... > ストレージのメンテナンス で保持を手動でオンにしてください。\r\n古いメッセージやアーカイブが削除される前に上限を確認できるように、オフのままにしてあります。"
 
 //ORI "Migrated from Syslog Watcher 6"
 21489 "Syslog Watcher 6 から移行"

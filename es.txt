@@ -2123,8 +2123,8 @@
 //ORI "Syslog Watcher Manager"
 12000 "Syslog Watcher Manager"
 
-//ORI "Settings for Syslog Watcher Manager (GUI application)."
-12001 "Configuración de Syslog Watcher Manager (aplicación con interfaz gráfica)."
+//ORI "Settings of Syslog Watcher Manager on this computer. They are saved for the current Windows user and do not change the server."
+12001 "Configuración de Syslog Watcher Manager en este equipo. Se guarda para el usuario actual de Windows y no modifica el servidor."
 
 //ORI "Behavior"
 12002 "Comportamiento"
@@ -2159,11 +2159,11 @@
 //ORI "Restart Syslog Watcher Manager to apply the language change."
 12013 "Reinicie Syslog Watcher Manager para aplicar el cambio de idioma."
 
-//ORI "Appearance"
-12014 "Apariencia"
+//ORI "Server Tab"
+12014 "Pestaña Servidor"
 
-//ORI "Appearance settings for Syslog Watcher Manager."
-12015 "Configuración de la apariencia de Syslog Watcher Manager."
+//ORI "Settings for the Server tab."
+12015 "Configuración de la pestaña Servidor."
 
 //ORI "System settings"
 12016 "Configuración del sistema"
@@ -2171,26 +2171,26 @@
 //ORI "Long date format"
 12017 "Formato de fecha larga"
 
-//ORI "Format used for long dates."
-12018 "Formato utilizado para las fechas largas."
+//ORI "Format used for long dates. If it is empty, the format from the Windows regional settings is used."
+12018 "Formato utilizado para las fechas largas. Si está vacío, se usa el formato de la configuración regional de Windows."
 
 //ORI "Short date format"
 12019 "Formato de fecha corta"
 
-//ORI "Format used for short dates."
-12020 "Formato utilizado para las fechas cortas."
+//ORI "Format used for short dates. If it is empty, the format from the Windows regional settings is used."
+12020 "Formato utilizado para las fechas cortas. Si está vacío, se usa el formato de la configuración regional de Windows."
 
 //ORI "Long time format"
 12021 "Formato de hora larga"
 
-//ORI "Format used for long times."
-12022 "Formato utilizado para las horas largas."
+//ORI "Format used for long times. If it is empty, the format from the Windows regional settings is used."
+12022 "Formato utilizado para las horas largas. Si está vacío, se usa el formato de la configuración regional de Windows."
 
 //ORI "Short time format"
 12023 "Formato de hora corta"
 
-//ORI "Format used for short times."
-12024 "Formato utilizado para las horas cortas."
+//ORI "Format used for short times. If it is empty, the format from the Windows regional settings is used."
+12024 "Formato utilizado para las horas cortas. Si está vacío, se usa el formato de la configuración regional de Windows."
 
 //ORI "Unable to Save Preference"
 12025 "No se puede guardar la preferencia"
@@ -2242,6 +2242,12 @@
 
 //ORI "When Syslog Watcher Manager starts, maximize its window. When No, the window opens with the size and position it had when Syslog Watcher Manager was last closed."
 12065 "Al iniciar Syslog Watcher Manager, maximizar su ventana. Si es No, la ventana se abre con el tamaño y la posición que tenía la última vez que se cerró Syslog Watcher Manager."
+
+//ORI "Language and Region"
+12066 "Idioma y región"
+
+//ORI "User interface language, and date and time formats."
+12067 "Idioma de la interfaz de usuario y formatos de fecha y hora."
 
 // Collector Configuration Window 12100
 //ORI "Syslog Collector Configuration"
@@ -4197,11 +4203,11 @@
 //ORI "Click Test (Dry Run) to validate sources without writing.\r\nClick Migrate to convert the configuration to Syslog Watcher 7."
 21405 "Haga clic en Prueba (simulación) para validar los orígenes sin escribir nada.\r\nHaga clic en Migrar para convertir la configuración a Syslog Watcher 7."
 
-//ORI "Migrate configuration from Syslog Watcher 6 to Syslog Watcher 7?\r\n\r\nSWNGServer and SW7Collector will be stopped, and SWNGServer will be set to manual start. The SW6 license will be moved to SW7 and removed from SW6. SW7 will use the existing SW6 storage folder (no message copy). Other SW6 data will remain on disk."
-21406 "¿Migrar la configuración de Syslog Watcher 6 a Syslog Watcher 7?\r\n\r\nSWNGServer y SW7Collector se detendrán, y SWNGServer se establecerá en inicio manual. La licencia de SW6 se moverá a SW7 y se quitará de SW6. SW7 usará la carpeta de almacenamiento de SW6 existente (sin copiar los mensajes). Los demás datos de SW6 permanecerán en el disco."
+//ORI "Migrate configuration from Syslog Watcher 6.x?\r\n\r\nSWNGServer and SW7Collector will be stopped, and SWNGServer will be set to manual start.\r\n\r\nThe SW6 license will be moved to SW7 and removed from SW6.\r\n\r\nSW7 will use the existing SW6 storage folder (no message copy)."
+21406 "¿Migrar la configuración de Syslog Watcher 6.x?\r\n\r\nSWNGServer y SW7Collector se detendrán, y SWNGServer se establecerá en inicio manual.\r\n\r\nLa licencia de SW6 se moverá a SW7 y se quitará de SW6.\r\n\r\nSW7 usará la carpeta de almacenamiento de SW6 existente (sin copiar los mensajes)."
 
-//ORI "Migration completed SUCCESSFULLY.\r\n\r\nSyslog Watcher 7 is ready to collect messages. Please start the Collector when you are ready.\r\n\r\nIf Syslog Watcher 6 had a license, it was moved to Syslog Watcher 7 and is no longer in Syslog Watcher 6 (see the log above). The SWNGServer service is set to manual start."
-21407 "La migración se completó CORRECTAMENTE.\r\n\r\nSyslog Watcher 7 está listo para recopilar mensajes. Inicie el Collector cuando esté listo.\r\n\r\nSi Syslog Watcher 6 tenía una licencia, se movió a Syslog Watcher 7 y ya no está en Syslog Watcher 6 (consulte el registro anterior). El servicio SWNGServer está establecido en inicio manual."
+//ORI "Migration completed SUCCESSFULLY.\r\n\r\nSyslog Watcher 7 is ready to collect messages. Please start the Collector when you are ready.\r\n\r\nIf Syslog Watcher 6 had a license, it was moved to Syslog Watcher 7 and is no longer in Syslog Watcher 6 (see the log above).\r\nThe SWNGServer service is set to manual start."
+21407 "La migración se completó CORRECTAMENTE.\r\n\r\nSyslog Watcher 7 está listo para recopilar mensajes. Inicie el Collector cuando esté listo.\r\n\r\nSi Syslog Watcher 6 tenía una licencia, se movió a Syslog Watcher 7 y ya no está en Syslog Watcher 6 (consulte el registro anterior).\r\nEl servicio SWNGServer está establecido en inicio manual."
 
 //ORI "Migration finished with ERRORS. Review the results log."
 21408 "La migración finalizó con ERRORES. Revise el registro de resultados."
@@ -4428,8 +4434,8 @@
 //ORI "WARNING: SW6 storage time zone differs from the server time zone. Daily archive and leftover SW6 files will keep the SW6 time zone:"
 21487 "ADVERTENCIA: la zona horaria del almacenamiento de SW6 difiere de la del servidor. El archivo histórico diario y los archivos restantes de SW6 conservarán la zona horaria de SW6:"
 
-//ORI "IMPORTANT: Syslog storage retention and storage archive retention are turned off.\r\n\r\nCheck that the migrated limits are correct, then turn retention on manually in Server > Server Configuration... > Storage Maintenance.\r\nIt is left off so you can review those limits before any old messages or archives are removed."
-21488 "IMPORTANTE: la retención del almacenamiento syslog y la retención del archivo histórico están desactivadas.\r\n\r\nCompruebe que los límites migrados son correctos y, después, active la retención manualmente en Servidor > Configuración del servidor... > Mantenimiento del almacenamiento.\r\nSe deja desactivada para que pueda revisar esos límites antes de que se eliminen mensajes o archivos históricos antiguos."
+//ORI "IMPORTANT: Syslog storage retention and storage archive retention are turned off.\r\n\r\nCheck that the migrated limits are correct, then turn retention on manually in\r\nServer > Server Configuration... > Storage Maintenance.\r\nIt is left off so you can review those limits before any old messages or archives are removed."
+21488 "IMPORTANTE: la retención del almacenamiento syslog y la retención del archivo histórico están desactivadas.\r\n\r\nCompruebe que los límites migrados son correctos y, después, active la retención manualmente en\r\nServidor > Configuración del servidor... > Mantenimiento del almacenamiento.\r\nSe deja desactivada para que pueda revisar esos límites antes de que se eliminen mensajes o archivos históricos antiguos."
 
 //ORI "Migrated from Syslog Watcher 6"
 21489 "Migrado desde Syslog Watcher 6"
