@@ -5590,5 +5590,8 @@
 //ORI "Generate"
 31211 "Erzeugen"
 
+//ORI "Auto: PAUSED"
+31212 "Auto: PAUSIERT" // auto-refresh drop-down: paused after a stopped or slow load; Refresh or picking an interval resumes it
+
 //ORI "For help, click Support."
 57345 "Hilfe erhalten Sie über Support."
