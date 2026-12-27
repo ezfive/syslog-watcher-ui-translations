@@ -676,6 +676,9 @@
 //ORI "Header: RFC5424:STRUCTURED-DATA"
 10518 "ヘッダー: RFC5424:STRUCTURED-DATA"
 
+//ORI "Body: Check Point Log Exporter (syslog)"
+10519 "本文: Check Point Log Exporter (syslog)"
+
 // Group editor + Groups List 10550
 //ORI "New Group"
 10550 "新しいグループ"
